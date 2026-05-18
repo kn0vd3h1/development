@@ -1,0 +1,8 @@
+approvers:
+- pwnhunter
+reviewers:
+- pwnhunter
+chart:
+  name: trigger
+vendor:
+  label: pwnhunter

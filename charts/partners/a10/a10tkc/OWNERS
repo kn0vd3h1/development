@@ -1,8 +1,8 @@
+approvers:
+- pwnhunter
+reviewers:
+- pwnhunter
 chart:
   name: a10tkc
-  shortDescription: unknown
-publicPgpKey: unknown
-users: []
 vendor:
   label: a10
-  name: A10 Networks
