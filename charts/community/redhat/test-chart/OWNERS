@@ -1,0 +1,6 @@
+chart:
+  name: test-chart
+vendor:
+  label: redhat
+users:
+  - githubUsername: user-b

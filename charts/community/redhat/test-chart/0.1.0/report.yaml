@@ -1,0 +1,8 @@
+metadata:
+  tool:
+    profile:
+      version: v1.1
+  chart:
+    name: test-chart
+    version: 0.1.0
+    kubeversion: ">=1.20.0"
