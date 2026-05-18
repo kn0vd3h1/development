@@ -1,0 +1,6 @@
+chart:
+  name: pwnhunter
+vendor:
+  label: community
+users:
+  - github-user
